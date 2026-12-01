@@ -1,7 +1,1 @@
-{
- "v": "V2.0.2",
- "msg": "Une nouvelle version de l'application est disponible. Téléchargez-là et installez-là.",
- "apk": "https://github.com/bakget/bulletins-annonces",
- "zip": "https://github.com/bakget/bulletins-annonces",
- "date": "2026-11-27"
-}
+{"m":"Une nouvelle version de l'application est disponible. Téléchargez-là et installez-là.","u":"https://github.com/bakget/bulletins-annonces","v":3000009,"t":1796130356907,"s":"dbecb8c2dfd8f63cfa6e72fa609b3ce3b5e6e3fe92866a983aab8ef4b69e1c4b"}
